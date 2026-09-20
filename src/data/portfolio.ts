@@ -42,6 +42,7 @@ import throughtheglass from '../img/personal/throughtheglass.png';
 import portfolio3D from '../img/personal/3dportfolio.png';
 import fslLens from '../img/personal/fsl-lens.png';
 import carGame from '../img/personal/car-game.png';
+import deepseekTracker from '../img/personal/deepseek-tracker.png';
 
 import agileProjectManagement from '../certificates/Agile Project Management.png';
 import foundationsOfProjectManagement from '../certificates/Foundations of Project Management.png';
@@ -135,4 +136,5 @@ export const projectImages = {
   portfolio3D,
   fslLens,
   carGame,
+  deepseekTracker,
 };
